@@ -1,0 +1,489 @@
+/* Font Import */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f9f4e8;
+  font-family: 'Prompt', sans-serif;
+  scroll-behavior: smooth;
+}
+
+  
+ /* Navbar */
+.navbar {
+    padding: 20px 40px;
+    background-color: #f9f4e8;
+    border-bottom: 2px solid black;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .nav-links {
+    display: flex;
+    list-style: none;
+    justify-content: flex-start;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .nav-links li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    font-weight: 500;
+  }
+  
+  
+  .about-section {
+    padding: 60px 8%;
+    background-color: #f9f4e8;
+
+  }
+  
+  .about-heading-centered {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0 5px; /* Decreased bottom space from 15px to 5px */
+
+  }
+  
+  
+  .about-heading-centered img {
+    width: 350px;       /* slightly larger width */
+    height: auto;       /* maintain original image ratio */
+    object-fit: contain;
+  }
+  
+  
+  .about-content-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  .about-img {
+    flex: 1;
+    min-width: 300px;
+  }
+  
+  .about-img img {
+    width: 100%;
+    max-width: 450px;
+  }
+  
+  .about-text {
+    flex: 1;
+    min-width: 280px;
+  }
+  
+  .about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+  
+  .about-text h2 span {
+    color: #f15bb5;
+  }
+  
+  .about-text p {
+    font-size: 1.3rem;
+    line-height: 1.7;
+    color: #2d2d2d;
+  }
+  
+  @media (max-width: 768px) {
+    .about-heading {
+      font-size: 2.2rem;
+      padding: 8px 16px;
+    }
+  
+    .about-content-wrapper {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .about-text h2 {
+      font-size: 1.8rem;
+    }
+  
+    .about-text p {
+      font-size: 1rem;
+    }
+  }
+  
+
+ /* Mission & Vision Section Styling */
+.mv-section {
+  background-color: #f9f4e8;
+  max-width: 1200px;
+  margin:  0 auto;
+  padding: 40px 20px;
+}
+
+.mv-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 50px;
+  gap: 50px;
+  flex-wrap: nowrap;
+}
+
+.mv-container.reverse {
+  flex-direction: row-reverse;
+}
+
+.mv-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.mission-text {
+  padding-left: 60px;
+}
+
+.mv-text h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+}
+
+.mv-text p {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  color: #333;
+}
+
+.mv-image {
+  flex: 1;
+  min-width: 350px;
+  text-align: center;
+}
+
+.mv-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .mv-container,
+  .mv-container.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .mv-text {
+    order: 1;
+  }
+
+  .mv-image {
+    order: 2;
+  }
+
+  .mv-text h2 {
+    font-size: 1.6rem;
+  }
+
+  .mv-text p {
+    font-size: 1rem;
+  }
+
+  .mv-image,
+  .mv-text {
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  .mission-text {
+    padding-left: 0;
+  }
+}
+
+
+
+ 
+/* Responsive adjustments   perfext  
+
+@media (max-width: 768px) {
+    .section {
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 30px;
+    }
+    
+    .image-container {
+        order: 1 !important; /* Image always comes after text on mobile  
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    .text-content {
+        order: 0;
+        text-align: center;
+    }
+}
+*/  
+ 
+
+
+
+  /* other section  
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #00715b;
+    gap: 80px; /* adds space between images and content  
+    margin-bottom: 80px; /* space before footer 
+  }
+  
+  .images {
+    position: relative;
+    width: 300px;
+    min-width: 280px;
+  }
+  
+  .image {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+    position: absolute;
+  }
+  
+  .image-top {
+    top: 0;
+    left: 0;
+    transform: rotate(-5deg);
+  }
+  
+  .image-bottom {
+    top: 220px;
+    left: 20px;
+    transform: rotate(5deg);
+  }
+  
+  .content {
+    max-width: 600px;
+  }
+  
+  .section {
+    margin-bottom: 60px;
+  }
+  
+  .heading {
+    font-size: 28px;
+    font-weight: bold;
+    font-family: 'Gochi Hand', cursive;
+    margin-bottom: 10px;
+    color: white;
+  }
+  
+  .text {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-left: 10px;
+    color: white;
+  }
+
+  
+  .team-section {
+    width: 100%;
+    text-align: center;
+    padding-top: 40px;
+  }
+
+  .team-title {
+    font-size: 48px;
+    margin-bottom: 60px;
+    word-spacing: 15px;
+    font-family: 'Gochi Hand', cursive;
+  }
+ 
+  .highlight {
+    color: #fea000;
+  }
+ 
+  .team-card {
+    width: 300px;
+    margin: 0 auto 50px auto;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    overflow: hidden;
+  }
+
+  .card-container {
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    margin-left: 100px;
+    margin-right: 100px;
+  }  
+ 
+  .card-upper {
+    width: 300px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+ 
+  .card-upper img {
+    width: 220px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+ 
+  .card-lower {
+    width: 300px;
+    height: 100px;
+    font-family: 'Prompt', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+ 
+  .card-lower h2 {
+    margin: 0;
+    font-size: 28px;
+  }
+ 
+  .card-lower p {
+    margin: 5px 0 0;
+    font-size: 20px;
+  }
+
+  .team-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+ 
+  .team-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 16px 32px rgba(244, 188, 5, 0.5); /* warm orange glow  
+  }
+  */
+
+ 
+.team-section {
+  padding: 40px 20px;
+  text-align: center;
+   
+}
+
+.team-heading {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  font-family: 'Gochi Hand', cursive;
+}
+
+.team-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.team-card {
+  text-align: center;
+}
+
+.team-card img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.member-info {
+  margin-top: 10px;
+}
+
+.member-info h3 {
+  margin: 5px 0;
+  font-size: 1.1rem;
+}
+
+.member-info p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+.site-footer {
+    background-color: #065f4f;
+    color: white;
+    font-family: 'Prompt', sans-serif;
+    padding: 40px 20px 10px;
+  }
+  
+  .footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: left;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  
+  .footer-left,
+  .footer-middle,
+  .footer-right {
+    flex: 1;
+    min-width: 200px;
+    margin: 10px 0;
+  }
+  
+  .footer-left h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+  
+  .footer-middle h4,
+  .footer-right h4 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+  }
+  
+  .footer-middle ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-middle ul li {
+    margin: 6px 0;
+  }
+  
+  .footer-middle ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .footer-middle ul li a:hover {
+    color: #ffdd57;
+  }
+  
+  .footer-right p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 20px;
+  }
+  
+
+
+
+
